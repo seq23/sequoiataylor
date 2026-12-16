@@ -1,4 +1,0 @@
-# The site is served by Cloudflare Pages (see .github and functions/). The old Netlify link only
-# fails deploy previews; this tells Netlify to skip every build.
-[build]
-  ignore = "exit 0"
