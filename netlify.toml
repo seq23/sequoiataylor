@@ -1,0 +1,7 @@
+# The Netlify site still has its 2020 settings ("gatsby build", publish "public/").
+# This page is plain files at the repo root, so the "build" copies them into public/.
+# publish = "." was tried and Netlify still looked for public/.
+# Header rules stay in _headers, which is copied along.
+[build]
+  command = "rm -rf public && mkdir public && tar --exclude=./public --exclude=./.git --exclude=./.netlify -cf - . | tar -xf - -C public"
+  publish = "public"
