@@ -1,0 +1,6 @@
+# The Netlify site still has its 2020 settings ("gatsby build", publish "public/").
+# This page is plain files at the repo root, so there is nothing to build.
+# This file overrides those settings. Header rules stay in _headers.
+[build]
+  command = "echo 'static site, nothing to build'"
+  publish = "."
