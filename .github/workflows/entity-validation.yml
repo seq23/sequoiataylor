@@ -65,6 +65,17 @@ jobs:
               node = by_id[project_id]
               assert {'@id': project_id} in person.get('owns', []), f'not in owns: {project_id}'
               assert node.get('creator', {}).get('@id') == person['@id']
+          related = {
+              'https://levels.time-2-read.com/#website': 'https://time-2-read.com/#website',
+              'https://billionairehighperformancecoach.com/#website': 'https://aplayermode.com/#website',
+          }
+          for site_id, parent_id in related.items():
+              node = by_id[site_id]
+              assert node.get('@type') == 'WebSite'
+              assert node.get('creator', {}).get('@id') == person['@id']
+              assert node.get('isPartOf', {}).get('@id') == parent_id
+              assert parent_id in by_id
+              assert f'href="{node["url"].rstrip("/")}"' in html
           forbidden = ['Fund I launched','Fund I actively investing','fund closed']
           machine_text = json.dumps(data)
           assert not any(term in machine_text for term in forbidden)
