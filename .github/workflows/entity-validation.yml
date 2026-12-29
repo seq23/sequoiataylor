@@ -61,8 +61,9 @@ jobs:
           assert finra.get('@type') == 'ProfilePage'
           assert finra.get('about', {}).get('@id') == person['@id']
           assert finra.get('url') == 'https://files.brokercheck.finra.org/individual/individual_4987360.pdf'
-          for project_id in ['https://time-2-read.com/#website','https://heygetonmylevel.com/#website','https://aplayermode.com/#website']:
+          for project_id in ['https://wekeepyouspry.com/#website','https://time-2-read.com/#website','https://aplayermode.com/#website','https://approvalprep.com/#website','https://weddingplannerfree.com/#website','https://keepmyproof.com/#website','https://peacebestillapp.com/#website']:
               node = by_id[project_id]
+              assert {'@id': project_id} in person.get('owns', []), f'not in owns: {project_id}'
               assert node.get('creator', {}).get('@id') == person['@id']
           forbidden = ['Fund I launched','Fund I actively investing','fund closed']
           machine_text = json.dumps(data)
