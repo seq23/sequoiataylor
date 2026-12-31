@@ -3,25 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Sequoia Taylor — investing, liquidity solutions, and founder support." />
-  <title>Sequoia Taylor</title>
+  <meta name="description" content="Sequoia Taylor — General Partner at West Peek Ventures, investor, and private-market liquidity and secondaries professional." />
+  <title>Sequoia Taylor | West Peek Ventures General Partner & Investor</title>
   <link rel="canonical" href="https://sequoiataylor.com/" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <!-- Open Graph / Twitter -->
-  <meta property="og:title" content="Sequoia Taylor" />
+  <meta property="og:title" content="Sequoia Taylor | West Peek Ventures General Partner & Investor" />
   <meta property="og:description" content="Wall Street → venture capital → startup trenches. Liquidity solutions, secondaries, and founder support." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sequoiataylor.com/" />
   <meta property="og:site_name" content="Sequoia Taylor" />
   <meta property="og:image" content="https://sequoiataylor.com/assets/sequoia.jpg" />
-  <meta property="og:image:alt" content="Portrait of Sequoia Taylor" />
+  <meta property="og:image:alt" content="Sequoia Taylor, General Partner at West Peek Ventures and private markets investor" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sequoia Taylor" />
+  <meta name="twitter:title" content="Sequoia Taylor | West Peek Ventures General Partner & Investor" />
   <meta name="twitter:description" content="Wall Street → venture capital → startup trenches. Liquidity solutions, secondaries, and founder support." />
   <meta name="twitter:image" content="https://sequoiataylor.com/assets/sequoia.jpg" />
+  <meta name="twitter:image:alt" content="Sequoia Taylor, General Partner at West Peek Ventures and private markets investor" />
 
   <!-- Basic favicon (emoji) -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
@@ -34,14 +35,13 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
+        "@type": "ProfilePage",
         "@id": "https://sequoiataylor.com/#webpage",
         "url": "https://sequoiataylor.com/",
-        "name": "Sequoia Taylor",
-        "description": "Sequoia Taylor — investing, liquidity solutions, and founder support.",
+        "name": "Sequoia Taylor | West Peek Ventures General Partner & Investor",
+        "description": "Sequoia Taylor — General Partner at West Peek Ventures, investor, and private-market liquidity and secondaries professional.",
         "primaryImageOfPage": {
-          "@type": "ImageObject",
-          "url": "https://sequoiataylor.com/assets/sequoia.jpg"
+          "@id": "https://sequoiataylor.com/#headshot"
         },
         "mainEntity": {
           "@id": "https://sequoiataylor.com/#person"
@@ -52,7 +52,9 @@
         "@id": "https://sequoiataylor.com/#person",
         "name": "Sequoia Taylor",
         "url": "https://sequoiataylor.com/",
-        "image": "https://sequoiataylor.com/assets/sequoia.jpg",
+        "image": {
+          "@id": "https://sequoiataylor.com/#headshot"
+        },
         "mainEntityOfPage": {
           "@id": "https://sequoiataylor.com/#webpage"
         },
@@ -84,16 +86,35 @@
           "https://www.threads.net/@betterSequoia"
         ],
         "subjectOf": [
-          { "@id": "https://sequoiataylor.com/#finra-profile" }
+          {
+            "@id": "https://sequoiataylor.com/#finra-profile"
+          },
+          {
+            "@id": "https://www.mogulmillennial.com/sequoia-taylor/#article"
+          }
         ],
         "owns": [
-          { "@id": "https://wekeepyouspry.com/#website" },
-          { "@id": "https://time-2-read.com/#website" },
-          { "@id": "https://aplayermode.com/#website" },
-          { "@id": "https://approvalprep.com/#website" },
-          { "@id": "https://weddingplannerfree.com/#website" },
-          { "@id": "https://keepmyproof.com/#website" },
-          { "@id": "https://peacebestillapp.com/#website" }
+          {
+            "@id": "https://wekeepyouspry.com/#website"
+          },
+          {
+            "@id": "https://time-2-read.com/#website"
+          },
+          {
+            "@id": "https://aplayermode.com/#website"
+          },
+          {
+            "@id": "https://approvalprep.com/#website"
+          },
+          {
+            "@id": "https://weddingplannerfree.com/#website"
+          },
+          {
+            "@id": "https://keepmyproof.com/#website"
+          },
+          {
+            "@id": "https://peacebestillapp.com/#website"
+          }
         ]
       },
       {
@@ -107,7 +128,9 @@
         "@id": "https://sequoiataylor.com/#finra-profile",
         "name": "FINRA BrokerCheck profile for Sequoia Taylor",
         "url": "https://files.brokercheck.finra.org/individual/individual_4987360.pdf",
-        "about": { "@id": "https://sequoiataylor.com/#person" },
+        "about": {
+          "@id": "https://sequoiataylor.com/#person"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Financial Industry Regulatory Authority"
@@ -118,65 +141,112 @@
         "@id": "https://wekeepyouspry.com/#website",
         "name": "We Keep You Spry",
         "url": "https://wekeepyouspry.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://time-2-read.com/#website",
         "name": "Time-2-Read",
         "url": "https://time-2-read.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://aplayermode.com/#website",
         "name": "A Player Mode",
         "url": "https://aplayermode.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://levels.time-2-read.com/#website",
         "name": "Levels",
         "url": "https://levels.time-2-read.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" },
-        "isPartOf": { "@id": "https://time-2-read.com/#website" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        },
+        "isPartOf": {
+          "@id": "https://time-2-read.com/#website"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://billionairehighperformancecoach.com/#website",
         "name": "Billionaire High Performance Coach",
         "url": "https://billionairehighperformancecoach.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" },
-        "isPartOf": { "@id": "https://aplayermode.com/#website" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        },
+        "isPartOf": {
+          "@id": "https://aplayermode.com/#website"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://approvalprep.com/#website",
         "name": "ApprovalPrep",
         "url": "https://approvalprep.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://weddingplannerfree.com/#website",
         "name": "Wedding Planner Free",
         "url": "https://weddingplannerfree.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://keepmyproof.com/#website",
         "name": "KeepMyProof",
         "url": "https://keepmyproof.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://peacebestillapp.com/#website",
         "name": "Peace Be Still",
         "url": "https://peacebestillapp.com/",
-        "creator": { "@id": "https://sequoiataylor.com/#person" }
+        "creator": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://sequoiataylor.com/#headshot",
+        "url": "https://sequoiataylor.com/assets/sequoia.jpg",
+        "contentUrl": "https://sequoiataylor.com/assets/sequoia.jpg",
+        "name": "Sequoia Taylor — official portrait",
+        "caption": "Sequoia Taylor, General Partner at West Peek Ventures and private markets investor",
+        "representativeOfPage": true,
+        "about": {
+          "@id": "https://sequoiataylor.com/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.mogulmillennial.com/sequoia-taylor/#article",
+        "url": "https://www.mogulmillennial.com/sequoia-taylor/",
+        "headline": "Sequoia Taylor on having a career in the private placement space",
+        "about": {
+          "@id": "https://sequoiataylor.com/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Mogul Millennial"
+        }
       }
     ]
   }
@@ -202,7 +272,7 @@
       <div class="hero-media">
         <img
           src="/assets/sequoia.jpg"
-          alt="Portrait of Sequoia Taylor"
+          alt="Sequoia Taylor, General Partner at West Peek Ventures and private markets investor"
           loading="eager"
           decoding="async"
           class="portrait"
@@ -247,7 +317,7 @@
 
           <p>Along the way, I’ve worn other hats: marketing and business development, interim Chief of Staff to the CEO of an ad tech startup (later acquired by Acxiom for $300M), and eventually Venture Partner at two VC firms and Entrepreneur-in-Residence at a micro fund.</p>
 
-          <p>Today, I advise clients on liquidity solutions and secondary transactions in growth and late-stage tech. I’m also an active angel investor, backing dozens of early-stage companies and participating in syndicates to support founders I believe in. I work closely with entrepreneurs on fundraising strategy, business development, and pitch coaching—while connecting them to my network of VCs and family offices.</p>
+          <p>I'm a General Partner at <a href="https://westpeek.ventures/">West Peek Ventures</a>. I advise clients on liquidity solutions and secondary transactions in growth and late-stage tech. I’m also an active angel investor, backing dozens of early-stage companies and participating in syndicates to support founders I believe in. I work closely with entrepreneurs on fundraising strategy, business development, and pitch coaching—while connecting them to my network of VCs and family offices.</p>
 
           <p>I studied Sociology (and a bit of Economics) at Wellesley College, but most of my education has come through experience: building, investing, and learning as a lifelong student of business and people. Over the years, I’ve gained a perspective on markets, money, and human behavior that often rivals those twice my age.</p>
         </div>
