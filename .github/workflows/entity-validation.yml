@@ -4,10 +4,10 @@ on:
   push:
     branches:
       - 'work/**'
-      - master
+      - main
   pull_request:
     branches:
-      - master
+      - main
 
 permissions:
   contents: read
@@ -79,5 +79,21 @@ jobs:
           forbidden = ['Fund I launched','Fund I actively investing','fund closed']
           machine_text = json.dumps(data)
           assert not any(term in machine_text for term in forbidden)
-          print('Entity graph validation PASS')
+          assert webpage['@type'] == 'ProfilePage'
+          image = by_id[person['image']['@id']]
+          assert image['@type'] == 'ImageObject'
+          assert image['about']['@id'] == person['@id']
+          assert webpage['primaryImageOfPage']['@id'] == image['@id']
+          assert image['contentUrl'] == 'https://sequoiataylor.com/assets/sequoia.jpg'
+          assert 'src="/assets/sequoia.jpg"' in html
+          assert 'alt="Sequoia Taylor, General Partner at West Peek Ventures and private markets investor"' in html
+          assert 'property="og:image" content="' + image['contentUrl'] + '"' in html
+          assert 'name="twitter:image" content="' + image['contentUrl'] + '"' in html
+          assert 'href="https://westpeek.ventures/"' in html
+          import xml.etree.ElementTree as ET
+          sitemap = ET.parse('sitemap.xml')
+          locs = [n.text for n in sitemap.findall('.//{http://www.google.com/schemas/sitemap-image/1.1}loc')]
+          assert image['contentUrl'] in locs
+          assert pathlib.Path('assets/sequoia.jpg').is_file()
+          print('Entity graph and official portrait validation PASS')
           PY
